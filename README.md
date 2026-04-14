@@ -1,6 +1,6 @@
 # Vivek Gangasani
 
-**Principal GenAI Architect | Technical Leader | Builder**
+**Head of Solutions Architecture, Inference| Technical Leader | Builder**
 
 Santa Clara, CA | [LinkedIn](https://www.linkedin.com/in/vivekgangasani/) | vivekrg13@gmail.com
 
